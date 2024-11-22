@@ -56,6 +56,7 @@ The system comprises the following major components:
 * Keywords or entities (e.g., "Donald Trump," "US election")
 * Subreddits (e.g., r/politics, r/worldnews)
 * Timeframes (start and end dates)
+
 3.1.3 The system shall retrieve posts and comments, including metadata such as:
 * User location (if available)
 * Post timestamp
