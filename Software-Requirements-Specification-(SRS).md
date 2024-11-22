@@ -86,6 +86,7 @@ The system comprises the following major components:
 3.5.2 The system shall aggregate sentiment scores over time to identify trends.
 ### 3.6. Temporal Analysis
 3.6.1 The system shall track entity usage frequency over user-defined time periods.
+
 3.6.2 The system shall identify trends in entity relationships based on:
 * Co-occurrence frequency
 * Changes in sentiment over time
@@ -94,12 +95,14 @@ The system comprises the following major components:
 3.7.1 The system shall extract location information from:
 * User-provided data (e.g., Reddit user profiles)
 * Contextual location mentions in text (e.g., "New York")
+
 3.7.2 The system shall map location-based sentiment trends using geospatial visualizations.
 ### 3.8. Visualization
 3.8.1 The system shall generate the following types of visualizations:
 * Line charts for temporal trends in entity usage or sentiment.
 * Heatmaps for geospatial analysis of location-based data.
 * Network graphs showing relationships between entities.
+
 3.8.2 The system shall allow users to customize visualizations by selecting:
 * Timeframes
 * Specific entities
