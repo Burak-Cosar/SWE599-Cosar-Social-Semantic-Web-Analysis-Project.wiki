@@ -4,4 +4,4 @@
 
 ## Sequence Diagram
 
-![Sequence Diagram](https://github.com/user-attachments/assets/7fbb178d-1108-49c7-a831-b10237756f66)
+![Sequence Diagram](https://github.com/user-attachments/assets/1fecc788-bf6e-4c32-9581-bff57d91bc83)
