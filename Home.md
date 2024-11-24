@@ -1,1 +1,1 @@
-Welcome to the SWE599-Cosar-Social-Semantic-Web-Analysis-Project wiki!
+Welcome to the Wiki page of Semantic Web Based Social Media Analysis Tool (SOMAT)!
