@@ -1,7 +1,7 @@
 ## 1. Introduction
 
 ### 1.1 Purpose
-The purpose of this document is to define the functional and non-functional requirements for the Semantic Web-Based Social Media Analysis (SWE-599) project. The system will analyze Reddit data to identify relationships between entities, analyze sentiment, track trends, and provide location-based inferences.
+The purpose of this document is to define the requirements for the Semantic Web-Based Social Media Analysis (SWE-599) project. The system will analyze Reddit data to identify relationships between entities, analyze sentiment, track trends, and provide location-based inferences.
 
 ### 1.2 Scope
 The system will allow users to analyze data by specifying:
@@ -10,7 +10,7 @@ The system will allow users to analyze data by specifying:
 * Context (e.g., politics, sports)
 * Timeframes for analysis
 
-The system will produce visualizations and insights to assist users in understanding trends, relationships, and sentiment. Use cases include social media trend analysis, political insights, and geographic sentiment mapping.
+The system will produce visualizations and insights to assist users in understanding trends, relationships, and sentiment. Use cases include social media trend analysis, insights, and geographic sentiment mapping.
 
 ### 1.3 Definitions and Acronyms
 * **API (Application Programming Interface):** A set of functions and protocols that allow different software applications to communicate with each other. In this project, the Reddit API is used to fetch data.
@@ -43,10 +43,10 @@ The system will produce visualizations and insights to assist users in understan
 ## 2. System Overview
 The system comprises the following major components:
 
-* Data Collector: Interfaces with the Reddit API to fetch posts and comments.
-* Data Processor: Extracts named entities, analyzes trends, and performs sentiment analysis.
-* Database: Stores processed data, entities, and analysis results.
 * User Interface: Allows users to specify parameters and view analysis results.
+* Data Collector: Interfaces with the Reddit API to fetch posts and comments.
+* Data Processor (NLP and Sentiment Analysis Modules): Extracts named entities, analyzes trends, and performs sentiment analysis.
+* Data Visualizer (Data Visualization Module): Visualizes the output based on results and user preferences. 
 
 ## 3. Functional Requirements
 ### 3.1. Data Collection
