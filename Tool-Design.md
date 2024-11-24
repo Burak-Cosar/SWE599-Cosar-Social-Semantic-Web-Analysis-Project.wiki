@@ -1,6 +1,6 @@
 ## Use Case Diagram
 
-![Use Case Diagram](https://github.com/user-attachments/assets/1a2a3cac-ba59-495f-aace-9354f150c275)
+![Use Case Diagram](https://github.com/user-attachments/assets/2cdad954-bacb-4882-bd49-90e8a990a9bd)
 
 ## Sequence Diagram
 
