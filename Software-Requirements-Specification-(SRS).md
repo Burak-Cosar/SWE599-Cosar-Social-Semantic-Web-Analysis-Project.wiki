@@ -120,5 +120,3 @@ The system comprises the following major components:
 3.10.1 The system shall notify users when:
 * Data retrieval or processing is complete.
 * Rate limits are reached, and requests are queued.
-
-3.10.2 The system shall allow users to set alerts for significant changes in trends or relationships.
