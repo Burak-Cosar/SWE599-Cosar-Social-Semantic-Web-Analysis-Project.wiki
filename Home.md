@@ -1,1 +1,1 @@
-Welcome to the Wiki page of Semantic Web Based Social Media Analysis Tool (SOMAT)!
+Welcome to the Wiki page of Semantic Web Based **So**cial **M**edia **A**nalysis **T**ool (SOMAT)!
