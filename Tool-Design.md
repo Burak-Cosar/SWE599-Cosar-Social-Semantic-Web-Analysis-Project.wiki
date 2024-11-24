@@ -4,4 +4,4 @@
 
 ## Sequence Diagram
 
-![Use Case Diagram](https://github.com/user-attachments/assets/c5741165-5254-435e-9742-d44651ae3306)
+![Sequence Diagram](https://github.com/user-attachments/assets/24bd0ad4-073c-4ed2-8853-1c9555bf8228)
